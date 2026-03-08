@@ -1,0 +1,5 @@
+{
+  "name": "Aura: Game Chat Filter",
+  "description": "An AI assistant that filters toxic game chat for SEA gamers, turning incoming toxicity into encouragement and softening outgoing messages.",
+  "requestFramePermissions": []
+}
